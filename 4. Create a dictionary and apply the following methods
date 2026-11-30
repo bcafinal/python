@@ -1,0 +1,27 @@
+# Create a dictionary
+
+student = {
+    "name": "Mary",
+    "age": 20,
+    "grade": "A"
+}
+
+print("Dictionary items using items():")
+print(student.items())
+
+print("Dictionary items by traversing:")
+
+for key, value in student.items():
+    print(key, ":", value)
+
+print("Age of student:", student["age"])
+
+print("Grade of student:", student.get("grade"))
+
+student["grade"] = "B"
+
+print("Updated dictionary:", student)
+
+dict_length = len(student)
+
+print("Length of the dictionary:", dict_length)
