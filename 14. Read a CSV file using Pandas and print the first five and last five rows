@@ -1,0 +1,11 @@
+import pandas as pd
+
+df = pd.read_csv(
+    "https://people.sc.fsu.edu/~jburkardt/data/csv/hw_288.csv"
+)
+
+print("First 5 Rows:")
+print(df.head(5))
+
+print("\nLast 5 Rows:")
+print(df.tail(5))
